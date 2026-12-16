@@ -1,4 +1,4 @@
-
+# Error handling need to be updated
 # Write details in CSV file and through dictionary value traversal logic.
 
 import boto3
