@@ -1,3 +1,4 @@
+# Error handling need to be updated
 import boto3
 import csv
 client = boto3.client('ec2')
