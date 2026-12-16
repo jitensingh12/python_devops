@@ -1,4 +1,7 @@
 # Error handling need to be updated
+
+# British Telecom Interview question
+
 import boto3
 import datetime
 client = boto3.client('ec2')
